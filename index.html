@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Nutrition Fruit Advisor</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="container">
+    <h1>⋆｡‧˚ʚ🍎ɞ˚‧｡⋆ Smart Nutrition Fruit Advisor ⋆｡‧˚ʚ🍎ɞ˚‧｡⋆</h1>
+    <hr>
+
+    <button onclick="getFruits()">Load Fruits</button>
+    <h3>Select Health Goal</h3>
+    
+    <select id="healthGoal">
+        <option value="">-- Choose Goal --</option>
+        <option value="weightLoss">Weight Loss (Low Calories)</option>
+        <option value="lowSugar">Low Sugar Diet</option>
+        <option value="energy">Energy Boost (High Carbs)</option>
+        <option value="muscle">Muscle Gain (High Protein)</option>
+    </select>
+    
+    <button onclick="recommendFruit()">Get Recommendation</button>
+    <p id="recommendationResult"></p>
+    
+    <button onclick="goToRecommendation()">✩Go to My Saved Fruits✩</button>
+
+    <h3>⋆˚꩜｡ Fruit Data ⋆˚꩜｡</h3>
+    <div id="fruitData"></div>
+
+    <h3>⋆˚꩜｡ Calculations ⋆˚꩜｡</h3>
+    <p id="averageCalories"></p>
+    <p id="highestSugar"></p>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
